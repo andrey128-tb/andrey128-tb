@@ -2,37 +2,31 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Andrey — Computer Science Student and Developer">
+  <img src="assets/hero-light.svg" width="100%" alt="Andrey — Cybersecurity & Systems">
 </picture>
 
-<br>
+<br><br>
 
 <a href="https://github.com/andrey128-tb">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/social-github-dark.svg">
-    <img src="assets/social-github-light.svg" width="155" alt="GitHub">
+    <img src="assets/social-github-light.svg" width="160" alt="GitHub">
   </picture>
 </a>
+&nbsp;
 <a href="https://www.facebook.com/st.1298">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/social-facebook-dark.svg">
-    <img src="assets/social-facebook-light.svg" width="155" alt="Facebook">
+    <img src="assets/social-facebook-light.svg" width="160" alt="Facebook">
   </picture>
 </a>
+&nbsp;
 <a href="https://www.instagram.com/dytas_adr">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/social-instagram-dark.svg">
-    <img src="assets/social-instagram-light.svg" width="155" alt="Instagram">
+    <img src="assets/social-instagram-light.svg" width="160" alt="Instagram">
   </picture>
 </a>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-banner.svg">
-  <img src="assets/terminal-banner-light.svg" width="100%" alt="Linux terminal banner">
-</picture>
-
 </div>
 
 ---
@@ -63,14 +57,6 @@ Wonder. Explore. Learn
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=dark" alt="Technology icons">
 </p>
-
-```text
-SYSTEMS       Linux • Arch Linux
-PROGRAMMING   Python • C++
-NETWORKING    TCP • UDP • Socket Programming
-TOOLS         Git • GitHub • Bash
-EXPLORING     Cybersecurity • DevSecOps
-```
 
 ## `03 / contribution activity`
 
