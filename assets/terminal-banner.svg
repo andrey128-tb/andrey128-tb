@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Linux terminal banner">
+<rect width="1200" height="190" rx="22" fill="#07130e" stroke="#276b45" stroke-width="2"/>
+<rect x="0" y="0" width="1200" height="42" rx="22" fill="#123522"/>
+<path d="M0 22v20h1200V22" fill="#123522"/>
+<circle cx="27" cy="21" r="6" fill="#ff6b6b"/><circle cx="49" cy="21" r="6" fill="#f6c85f"/><circle cx="71" cy="21" r="6" fill="#63d68b"/>
+<text x="600" y="27" text-anchor="middle" fill="#b8e8c8" font-family="monospace" font-size="15">andrey@archlinux: ~</text>
+<g font-family="monospace" font-size="23">
+<text x="48" y="91" fill="#79e5a0">$</text><text x="78" y="91" fill="#e5f8eb"> uname -s</text><text x="285" y="91" fill="#79e5a0">Linux</text>
+<text x="48" y="132" fill="#79e5a0">$</text><text x="78" y="132" fill="#e5f8eb"> printf "Always learning. Always building."</text>
+<text x="48" y="166" fill="#79e5a0">▌</text>
+</g></svg>

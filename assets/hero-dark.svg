@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Andrey — Linux and Open Source Developer</title>
+<desc id="desc">A green terminal-inspired banner with a custom illustration of a developer working at a Linux terminal.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07130e"/><stop offset="1" stop-color="#101d17"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39d98a"/><stop offset="1" stop-color="#a3ffbf"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="330" rx="30" fill="url(#bg)"/>
+<circle cx="1010" cy="70" r="130" fill="#1c9b5c" opacity=".12" filter="url(#shadow)"/>
+<path d="M0 270 Q260 210 480 290 T920 250 T1200 270 V330 H0Z" fill="#0b2418" opacity=".75"/>
+<g opacity=".18" stroke="#5ce69a"><path d="M0 52H1200M0 92H1200M0 132H1200M0 172H1200M0 212H1200M0 252H1200"/><path d="M80 0V330M160 0V330M240 0V330M320 0V330M400 0V330M480 0V330M560 0V330M640 0V330M720 0V330M800 0V330M880 0V330M960 0V330M1040 0V330M1120 0V330"/></g>
+<g transform="translate(75 54)">
+  <circle cx="110" cy="108" r="98" fill="#0d2a1b" stroke="#49d98b" stroke-width="3"/>
+  <circle cx="110" cy="108" r="84" fill="#10291d" stroke="#9affbb" stroke-opacity=".4"/>
+  <!-- stylized person and terminal illustration -->
+  <rect x="35" y="111" width="150" height="75" rx="10" fill="#07140e" stroke="#43c77e" stroke-width="3"/>
+  <rect x="45" y="121" width="130" height="54" rx="5" fill="#0d2117"/>
+  <path d="M57 139l10 8-10 8m20 0h35" fill="none" stroke="#7df5a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 91c0-28 17-47 39-47 24 0 39 20 39 46l-7 25H91Z" fill="#d5a77f"/>
+  <path d="M80 91c-3-35 16-58 44-58 28 0 47 22 43 57-10-7-16-18-19-29-13 17-35 25-68 30Z" fill="#26372c"/>
+  <path d="M108 94q13 8 25 0" fill="none" stroke="#704d3d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="108" cy="82" r="3" fill="#17251b"/><circle cx="139" cy="82" r="3" fill="#17251b"/>
+  <path d="M94 115l-29 25m74-26 28 20" stroke="#d5a77f" stroke-width="13" stroke-linecap="round"/>
+  <path d="M62 140l-13 13m118-18 11 13" stroke="#e6bc93" stroke-width="9" stroke-linecap="round"/>
+  <path d="M79 189h62l15 12H64Z" fill="#245d3c"/>
+  <circle cx="178" cy="42" r="7" fill="#9affbb"/><circle cx="43" cy="53" r="4" fill="#9affbb" opacity=".6"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <text x="330" y="112" fill="#a7f3c2" font-size="20" letter-spacing="5">HELLO, WORLD_</text>
+  <text x="326" y="174" fill="#f1fff5" font-size="60">ANDREY</text>
+  <text x="330" y="211" fill="#b9d9c4" font-size="23">Computer Science Student · Developer</text>
+  <text x="330" y="258" fill="#65df98" font-size="17">$ explore linux  &amp;&amp;  build things  &amp;&amp;  learn</text>
+</g>
+<g transform="translate(940 112)" fill="none" stroke="#58d98d" stroke-width="3" opacity=".75">
+  <rect x="0" y="0" width="190" height="116" rx="12"/>
+  <path d="M0 29h190" opacity=".55"/><circle cx="18" cy="15" r="4" fill="#58d98d"/><circle cx="34" cy="15" r="4" fill="#58d98d" opacity=".55"/><circle cx="50" cy="15" r="4" fill="#58d98d" opacity=".3"/>
+  <path d="M22 53l11 9-11 9m25 0h63M22 88l11 9-11 9m25 0h43" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1128" y="302" fill="#6ba982" font-family="ui-monospace, monospace" font-size="13" text-anchor="end">ANDREY128-TB // 2026</text>
+</svg>
