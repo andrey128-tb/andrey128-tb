@@ -1,6 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="Facebook">
-<rect x="1" y="1" width="298" height="62" rx="31" fill="#153a27" stroke="#3c9b65" stroke-width="2"/>
-<circle cx="34" cy="32" r="17" fill="none" stroke="#b7f7cc" stroke-width="2"/>
-<text x="34" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#b7f7cc">f</text>
-<text x="66" y="39" font-family="Arial,sans-serif" font-size="22" font-weight="600" fill="#b7f7cc">Facebook</text>
+<svg width="165" height="40" viewBox="0 0 165 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pill / Tech Chamfered Badge -->
+  <rect x="1" y="1" width="163" height="38" rx="8" fill="#0B1411" stroke="#1E3A30" stroke-width="1.2"/>
+  
+  <!-- Left Accent Indicator Bar -->
+  <rect x="1" y="11" width="2.5" height="18" rx="1" fill="#10B981"/>
+
+  <!-- Icon Container -->
+  <rect x="10" y="7" width="26" height="26" rx="6" fill="#10261E" stroke="#10B981" stroke-width="0.6" stroke-opacity="0.35"/>
+  <g transform="translate(15, 12) scale(0.6667)">
+    <path d="M13.5 21v-8.2h2.75l.41-3.2H13.5V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14c-.29-.04-1.3-.14-2.47-.14-2.45 0-4.12 1.49-4.12 4.23v2.37H7.4v3.2h2.8V21h3.3z" fill="#10B981"/>
+  </g>
+
+  <!-- Label -->
+  <text x="46" y="24.5" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="600" fill="#E5E7EB" letter-spacing="0.4">Facebook</text>
+
+  <!-- Subtle Right Arrow / Prompt -->
+  <path d="M 148 16 L 152 20 L 148 24" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
 </svg>

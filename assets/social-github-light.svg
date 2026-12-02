@@ -1,6 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="GitHub">
-<rect x="1" y="1" width="298" height="62" rx="31" fill="#e0f2e6" stroke="#86c99e" stroke-width="2"/>
-<circle cx="34" cy="32" r="17" fill="none" stroke="#14532d" stroke-width="2"/>
-<text x="34" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#14532d">G</text>
-<text x="66" y="39" font-family="Arial,sans-serif" font-size="22" font-weight="600" fill="#14532d">GitHub</text>
+<svg width="165" height="40" viewBox="0 0 165 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pill / Tech Chamfered Badge -->
+  <rect x="1" y="1" width="163" height="38" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  
+  <!-- Left Accent Indicator Bar -->
+  <rect x="1" y="11" width="2.5" height="18" rx="1" fill="#059669"/>
+
+  <!-- Icon Container -->
+  <rect x="10" y="7" width="26" height="26" rx="6" fill="#ECFDF5" stroke="#059669" stroke-width="0.6" stroke-opacity="0.35"/>
+  <g transform="translate(15, 12) scale(0.6667)">
+    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="#059669"/>
+  </g>
+
+  <!-- Label -->
+  <text x="46" y="24.5" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="600" fill="#0F172A" letter-spacing="0.4">GitHub</text>
+
+  <!-- Subtle Right Arrow / Prompt -->
+  <path d="M 148 16 L 152 20 L 148 24" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
 </svg>
