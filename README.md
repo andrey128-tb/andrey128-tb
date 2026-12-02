@@ -39,7 +39,7 @@
 
 ## `01 / whoami`
 
-**Andrey** — Computer Science Student @ HCMUS
+**Duy Thai** — Information Technology Student (HCMUS)
 
 *Curious about what's under the hood.*
 
@@ -72,34 +72,8 @@ TOOLS         Git • GitHub • Bash
 EXPLORING     Cybersecurity • DevSecOps
 ```
 
-## `03 / GitHub statistics`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrey128-tb&show_icons=true&hide_border=true&bg_color=0d1b13&title_color=7ee6a1&icon_color=5bd68b&text_color=c9dfd0&ring_color=5bd68b" alt="Andrey's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrey128-tb&layout=compact&hide_border=true&bg_color=0d1b13&title_color=7ee6a1&text_color=c9dfd0" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=andrey128-tb&hide_border=true&background=0d1b13&ring=5bd68b&fire=7ee6a1&currStreakLabel=7ee6a1&sideLabels=c9dfd0&currStreakNum=ffffff&sideNums=ffffff&dates=9bb7a5" alt="GitHub contribution streak">
-</p>
-
-<sub>Statistics are provided by third-party services and may be delayed, incomplete or subject to service limits. Top Languages reflects public repository code distribution, not proficiency. / Thống kê do dịch vụ bên thứ ba cung cấp, có thể bị trễ hoặc thiếu; Top Languages không đại diện cho trình độ.</sub>
-
-## `04 / contribution activity`
+## `03 / contribution activity`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andrey128-tb/andrey128-tb/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation">
 </p>
-
-## `05 / connect`
-
-**EN** — Interested in programming, Linux, networking or open-source projects? Feel free to explore my repositories and connect with me.
-
-**VI** — Nếu bạn cũng quan tâm đến lập trình, Linux, mạng máy tính hoặc các dự án mã nguồn mở, hãy ghé thăm những repository của mình nhé!
-
-```bash
-$ echo "Thanks for visiting!"
-Thanks for visiting!
-
-Always learning. Always building.
-```
