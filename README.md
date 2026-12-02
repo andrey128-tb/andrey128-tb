@@ -55,25 +55,10 @@ $ interests
 Linux • Programming • Networking • Cybersecurity
 
 $ philosophy
-Understand deeply. Build thoughtfully. Keep exploring.
+Wonder. Explore. Learn
 ```
 
-## `02 / selected projects`
-
-A few repositories that represent what I'm learning and building.  
-Một số repository thể hiện những gì mình đang học và phát triển.
-
-| Project | Description |
-|---|---|
-| [**p2p-lan-messenger**](https://github.com/andrey128-tb/p2p-lan-messenger) | **EN:** Peer-to-peer messaging and file sharing for devices on the same LAN/Wi-Fi network, built with Python Socket Programming. <br> **VI:** Ứng dụng nhắn tin và chia sẻ tệp ngang hàng giữa các thiết bị trong cùng mạng LAN/Wi-Fi bằng Python Socket Programming. |
-| [**thinkpad-arch-handbook**](https://github.com/andrey128-tb/thinkpad-arch-handbook) | **EN:** Personal handbook for installing, configuring, maintaining, backing up and troubleshooting Arch Linux on a Lenovo ThinkPad E14 Gen 7. <br> **VI:** Tài liệu cá nhân về cài đặt, cấu hình, bảo trì, sao lưu và xử lý sự cố Arch Linux trên Lenovo ThinkPad E14 Gen 7. |
-| [**devsec-labs**](https://github.com/andrey128-tb/devsec-labs) | **EN:** Hands-on labs, notes, tools and projects covering Linux, Security, DevSecOps, Cloud and AI Security. <br> **VI:** Tổng hợp bài thực hành, ghi chú, công cụ và dự án về Linux, Security, DevSecOps, Cloud và AI Security. |
-| [**skills-github-pages**](https://github.com/andrey128-tb/skills-github-pages) | **EN:** A GitHub Skills exercise for creating a site or blog with GitHub Pages. <br> **VI:** Bài thực hành GitHub Skills về tạo website hoặc blog với GitHub Pages. |
-
-> These repositories are works in progress. Please check each repository for its current status, documentation and implementation details.  
-> Các repository vẫn đang được phát triển; hãy xem từng repository để biết trạng thái và tài liệu mới nhất.
-
-## `03 / technologies & tools`
+## `02 / technologies & tools`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=dark" alt="Technology icons">
@@ -87,7 +72,7 @@ TOOLS         Git • GitHub • Bash
 EXPLORING     Cybersecurity • DevSecOps
 ```
 
-## `04 / GitHub statistics`
+## `03 / GitHub statistics`
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrey128-tb&show_icons=true&hide_border=true&bg_color=0d1b13&title_color=7ee6a1&icon_color=5bd68b&text_color=c9dfd0&ring_color=5bd68b" alt="Andrey's GitHub stats">
@@ -100,13 +85,13 @@ EXPLORING     Cybersecurity • DevSecOps
 
 <sub>Statistics are provided by third-party services and may be delayed, incomplete or subject to service limits. Top Languages reflects public repository code distribution, not proficiency. / Thống kê do dịch vụ bên thứ ba cung cấp, có thể bị trễ hoặc thiếu; Top Languages không đại diện cho trình độ.</sub>
 
-## `05 / contribution activity`
+## `04 / contribution activity`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andrey128-tb/andrey128-tb/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation">
 </p>
 
-## `06 / connect`
+## `05 / connect`
 
 **EN** — Interested in programming, Linux, networking or open-source projects? Feel free to explore my repositories and connect with me.
 
@@ -118,9 +103,3 @@ Thanks for visiting!
 
 Always learning. Always building.
 ```
-
----
-
-<div align="center">
-  <sub>Designed with curiosity, powered by Linux. 🌱</sub>
-</div>
