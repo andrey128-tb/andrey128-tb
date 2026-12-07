@@ -60,11 +60,8 @@ Wonder. Explore. Learn.
 ## `02 / technologies & tools`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=light">
-    <img src="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=dark" alt="Technology icons: Linux, Arch, Python, C++, Bash, Git, GitHub, VS Code">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=linux,arch,python,cpp,bash,git,github,vscode&theme=dark" alt="Technology icons: Linux, Arch, Python, C++, Bash, Git, GitHub, VS Code">
+
 </p>
 
 ## `03 / contribution activity`
